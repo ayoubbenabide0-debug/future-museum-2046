@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Museum 2046</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span>FM</span>
+                <div>
+                    Future Museum
+                    <small>MUSEUM 2046</small>
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+                <p>Explore Humanity's Achievements</p>
+                <span>
+                    Discover the past, understand the present,
+                    and imagine the future.
+                </span>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                AI Assistant Online
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="header">
+                <div>
+                    <h1>Museum AI Assistant</h1>
+                    <p>Powered by Groq AI & MCP</p>
+                </div>
+
+                <div class="badge">
+                    Horizon 2046
+                </div>
+            </header>
+
+            <!-- Chat -->
+            <section class="chat-container">
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="welcome-message">
+                        <h2>Welcome to Future Museum</h2>
+
+                        <p>
+                            Ask anything about humanity's achievements,
+                            historical milestones and green skills.
+                        </p>
+
+                        <div class="suggestions">
+
+                            <button
+                                class="suggestion-btn"
+                                onclick="sendSuggestion('What happened in 2023?')">
+                                What happened in 2023?
+                            </button>
+
+                            <button
+                                class="suggestion-btn"
+                                onclick="sendSuggestion('Show me the museum eras')">
+                                Show me the museum eras
+                            </button>
+
+                            <button
+                                class="suggestion-btn"
+                                onclick="sendSuggestion('What are green skills?')">
+                                What are green skills?
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Input -->
+                <form class="chat-form" id="chatForm">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        placeholder="Ask the Museum AI anything..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="sendButton">
+                        Send
+                    </button>
+
+                </form>
+
+                <p class="disclaimer">
+                    AI can make mistakes. Historical facts and future
+                    projections are treated separately.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
